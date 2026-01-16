@@ -2,3 +2,5 @@ pandas
 sqlalchemy
 requests
 beautifulsoup4
+selenium
+selenium-stealth
